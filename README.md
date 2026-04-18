@@ -1,5 +1,4 @@
 # FYP-Fake-Currency-Detection
-# Fake Currency Detection System
 
 ## Project Status
 
