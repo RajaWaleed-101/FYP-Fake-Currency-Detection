@@ -1,27 +1,30 @@
 # FYP-Fake-Currency-Detection
 # Fake Currency Detection System
 
-## Project Overview
+## Project Status
 
-This project is a mobile based system that detects whether a currency note is real or fake using image processing and machine learning. The user captures an image of a note, and the system analyzes it to give a result along with highlighted suspicious regions.
+This project is currently in the initial phase. Planning, research, and dataset collection are in progress.
 
-## Objective
+## Project Idea
 
-* Detect fake currency notes using AI models
-* Provide real time results through a mobile application
-* Highlight security features or regions that indicate a fake note
+This project aims to build a mobile application that can detect whether a currency note is real or fake using image processing and machine learning techniques.
 
-## Features
+## Objectives
 
-* Capture note image using camera
-* Automatic note detection and cropping
-* Background removal for better accuracy
-* Image classification using trained model
-* Result output: Real or Fake
-* Highlight suspicious regions
-* Store scan history (optional)
+* Build a system to classify currency notes as real or fake
+* Develop a mobile app for capturing note images
+* Apply preprocessing techniques like cropping and background removal
+* Train a machine learning model for classification
 
-## Tech Stack
+## Planned Features
+
+* Capture image using mobile camera
+* Detect and crop currency note
+* Remove background from image
+* Classify note using AI model
+* Display result to user
+
+## Tech Stack (Planned)
 
 Frontend:
 
@@ -30,52 +33,29 @@ Frontend:
 Backend / ML:
 
 * Python
-* TensorFlow / PyTorch
+* TensorFlow or PyTorch
 * OpenCV
 
-Libraries:
+## Current Progress
 
-* rembg (background removal)
-* NumPy, Pillow
+* Project idea finalized
+* Tools and technologies selected
+* Initial scripts testing started
 
-## System Workflow
+## Next Steps
 
-1. User opens the app
-2. Camera opens automatically
-3. User captures note image
-4. Image is preprocessed (crop + background removal)
-5. Model analyzes the image
-6. Result is displayed with explanation
+* Collect and prepare dataset
+* Implement image preprocessing (crop and background removal)
+* Train initial model
+* Start Flutter app development
 
-## Project Structure
+## Project Structure (Planned)
 
-* dataset/ → images of currency notes
-* model/ → trained ML models
-* scripts/ → preprocessing and training scripts
-* app/ → Flutter mobile application
-* docs/ → documentation and reports
-
-## Installation and Setup
-
-### Python Setup
-
-* Install Python 3.10 or above
-* Install dependencies:
-  pip install opencv-python numpy pillow rembg tensorflow
-
-### Flutter Setup
-
-* Install Flutter SDK
-* Run:
-  flutter pub get
-  flutter run
-
-## Usage
-
-* Launch the mobile app
-* Capture a currency note
-* Wait for processing
-* View result on screen
+* dataset/
+* model/
+* scripts/
+* app/
+* docs/
 
 ## Team Members
 
@@ -87,13 +67,7 @@ Libraries:
 
 * Mr.Junaid Khan
 
-## Future Improvements
+## Notes
 
-* Improve model accuracy with larger dataset
-* Add support for multiple currencies
-* Real time video detection
-* Cloud based model integration
+This repository will be updated regularly as development progresses.
 
-## License
-
-This project is for educational purposes only.
